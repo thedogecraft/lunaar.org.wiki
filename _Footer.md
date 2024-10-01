@@ -1,0 +1,1 @@
+Join the [Discord](https://dsc.gg/parcoil)
